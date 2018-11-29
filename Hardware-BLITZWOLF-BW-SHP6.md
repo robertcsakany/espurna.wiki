@@ -15,7 +15,7 @@
 * Rated current: 10A (2300W)
 * Product size: L7 x W4.4
 
-It is the brother of BW SHP2 model, the hardware is a little bit different, but fully compatiblewith it. The hardware itself is a variant of Gosund SP-111, the images are used from one of that german language tutorial [tutorial](https://www.bastelbunker.de/gosund-sp111-mit-tasmota).
+It is the brother of BW SHP2 model, the hardware is a little bit different, but fully compatible with it. The hardware itself is a variant of Gosund SP-111, the images are used from one of that german language tutorial [tutorial](https://www.bastelbunker.de/gosund-sp111-mit-tasmota).
 
 ## Flashing
 
