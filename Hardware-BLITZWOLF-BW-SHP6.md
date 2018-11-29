@@ -1,6 +1,6 @@
 # BLITZWOLF BW-SHP6
 
-![BLITZWOLF BW-SHP6](images/devices/blitzwolf-bw-shp6.jpg)
+![BLITZWOLF BW-SHP6](images/devices/blitzwolf-bw-shp6.jpeg)
 
 |Property|Value|
 |---|---|
