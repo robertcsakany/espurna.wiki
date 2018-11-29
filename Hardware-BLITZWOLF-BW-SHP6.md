@@ -5,7 +5,7 @@
 |Property|Value|
 |---|---|
 |Manufacturer|BlitzWolf|
-|Product page|[BlitzWolf Link](https://www.aliexpress.com/item/BlitzWolf-BW-SHP6-EU-Plug-Metering-Version-WIFI-Smart-Socket-220V-240V-10A-Work-with-Amazon/32933098972.html)<br>[Banggood Link](https://www.banggood.com/BlitzWolf-BW-SHP6-EU-Plug-Metering-Version-WIFI-Smart-Socket-220V-240V-10A-Work-with-Amazon-Alexa-p-1356981.html)|
+|Product page|[BlitzWolf Link](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html)<br>[Aliexpress Link](https://www.aliexpress.com/item/BlitzWolf-BW-SHP6-EU-Plug-Metering-Version-WIFI-Smart-Socket-220V-240V-10A-Work-with-Amazon/32933098972.html)<br>[Banggood Link](https://www.banggood.com/BlitzWolf-BW-SHP6-EU-Plug-Metering-Version-WIFI-Smart-Socket-220V-240V-10A-Work-with-Amazon-Alexa-p-1356981.html)|
 |Wiki page||
 |Build flag|`BLITZWOLF_BWSHP2`|
 
